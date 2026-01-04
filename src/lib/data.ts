@@ -1,0 +1,82 @@
+import { MenuItem, Event } from "@/types";
+
+export const menuItems: MenuItem[] = [
+  {
+    id: "1",
+    name: "Signature Espresso",
+    description: "Rich, full-bodied espresso shot with notes of dark chocolate.",
+    price: 150,
+    category: "coffee",
+    image: "https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?q=80&w=800&auto=format&fit=crop",
+    tags: ["veg", "bestseller"],
+    available: true,
+  },
+  {
+    id: "2",
+    name: "Hazelnut Latte",
+    description: "Smooth espresso with steamed milk and roasted hazelnut syrup.",
+    price: 220,
+    category: "coffee",
+    image: "https://images.unsplash.com/photo-1541167760496-1628856ab772?q=80&w=800&auto=format&fit=crop",
+    tags: ["veg", "bestseller"],
+    available: true,
+  },
+  {
+    id: "3",
+    name: "Classic Croissant",
+    description: "Buttery, flaky, and freshly baked every morning.",
+    price: 180,
+    category: "bakery",
+    image: "https://images.unsplash.com/photo-1555507036-ab1f4038808a?q=80&w=800&auto=format&fit=crop",
+    tags: ["veg"],
+    available: true,
+  },
+  {
+    id: "4",
+    name: "Avocado Toast",
+    description: "Sourdough toast topped with smashed avocado, cherry tomatoes, and feta.",
+    price: 350,
+    category: "snack",
+    image: "https://images.unsplash.com/photo-1588137372308-15f75323ca8d?q=80&w=800&auto=format&fit=crop",
+    tags: ["veg", "vegan"],
+    available: true,
+  },
+  {
+    id: "5",
+    name: "Blueberry Cheesecake",
+    description: "Creamy cheesecake with a fresh blueberry compote.",
+    price: 280,
+    category: "dessert",
+    image: "https://images.unsplash.com/photo-1533134242443-d4fd215305ad?q=80&w=800&auto=format&fit=crop",
+    tags: ["veg"],
+    available: true,
+  },
+  {
+    id: "6",
+    name: "Iced Matcha Latte",
+    description: "Premium Japanese matcha whisked with milk and ice.",
+    price: 240,
+    category: "beverage",
+    image: "https://images.unsplash.com/photo-1515823662972-da6a2e4d3002?q=80&w=800&auto=format&fit=crop",
+    tags: ["veg", "vegan"],
+    available: true,
+  },
+];
+
+export const events: Event[] = [
+  {
+    id: "1",
+    title: "Coffee Tasting Workshop",
+    description: "Learn the art of coffee tasting with our head barista.",
+    date: "2023-11-15T10:00:00",
+    image: "https://images.unsplash.com/photo-1442512595331-e89e7385a861?q=80&w=800&auto=format&fit=crop",
+    price: 500,
+  },
+  {
+    id: "2",
+    title: "Live Jazz Night",
+    description: "Enjoy smooth jazz and great coffee every Friday evening.",
+    date: "2023-11-17T19:00:00",
+    image: "https://images.unsplash.com/photo-1511192336575-5a79af67a629?q=80&w=800&auto=format&fit=crop",
+  },
+];
